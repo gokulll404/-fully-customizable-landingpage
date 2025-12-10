@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.landing-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    #0b132b 100%
+  );
+}
+
+.landing-header {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+}
+
+.landing-logo {
+  height: 60px;
+  cursor: pointer;
+  transition: transform 0.25s ease-in-out;
+}
+
+.landing-logo:hover {
+  transform: scale(1.05);
+}
+
+.landing-hero {
+  max-width: 900px;
+  margin-top: 6rem;
+  text-align: center;
+}
+
+.landing-title {
+  font-size: 3.4rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.landing-subtext {
+  font-size: 1.2rem;
+  opacity: 0.85;
+  margin-bottom: 35px;
+}
+
+.landing-btn {
+  background-color: var(--primary);
+  padding: 14px 34px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.25);
+  color: white;
+}
+
+.landing-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 10px 26px rgba(0, 0, 0, 0.32);
+}
+
+@media (max-width: 768px) {
+  .landing-title {
+    font-size: 2.4rem;
+  }
+
+  .landing-hero {
+    padding: 0 20px;
+    margin-top: 3.5rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===========================================
+   THEME PRESETS
+=========================================== */
+
+.theme-default {
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    #0b132b 100%
+  );
+}
+
+.theme-dark {
+  background: linear-gradient(
+    135deg,
+    #000000 0%,
+    #1e1e1e 100%
+  );
+}
+
+.theme-neon {
+  background: linear-gradient(
+    135deg,
+    #ff00cc 0%,
+    #333399 100%
+  );
+}
+
+.theme-glass {
+  backdrop-filter: blur(28px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ===========================================
+   HERO LAYOUT STYLES
+=========================================== */
+
+.layout-center .landing-hero {
+  text-align: center;
+  margin: auto;
+}
+
+.layout-left .landing-hero {
+  text-align: left;
+  max-width: 600px;
+  margin-left: 10%;
+}
+
+.layout-right .landing-hero {
+  text-align: right;
+  max-width: 600px;
+  margin-right: 10%;
+}
