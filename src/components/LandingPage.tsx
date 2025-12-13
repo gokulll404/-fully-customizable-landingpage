@@ -3,7 +3,6 @@ import { useSettings } from "../context/SettingsContext";
 import "./landingpage.css";
 import type { CSSProperties } from "react";
 
-
 const LandingPage: React.FC = () => {
   const { settings } = useSettings();
 
@@ -29,7 +28,11 @@ const LandingPage: React.FC = () => {
     >
       <header className="landing-header">
         {settings.logoUrl && (
-          <img src={settings.logoUrl} className="landing-logo" alt="logo" />
+          <img
+            src={settings.logoUrl}
+            className="landing-logo animate-fade"
+            alt="logo"
+          />
         )}
       </header>
 
@@ -39,17 +42,29 @@ const LandingPage: React.FC = () => {
           textAlign: settings.textAlign as CSSProperties["textAlign"],
         }}
       >
-        <h1 style={{ fontSize: settings.headingSize }}>
+        <h1
+          className="landing-title animate-up"
+          style={{
+            fontSize: settings.headingSize,
+          }}
+        >
           {settings.headline}
         </h1>
 
-        <p style={{ fontSize: settings.subtextSize }}>
+        <p
+          className="landing-subtext animate-up"
+          style={{
+            fontSize: settings.subtextSize,
+          }}
+        >
           {settings.subtext}
         </p>
 
         <button
-          className="landing-btn"
-          style={{ backgroundColor: "var(--primary)" }}
+          className="landing-btn animate-up"
+          style={{
+            backgroundColor: "var(--primary)",
+          }}
         >
           {settings.buttonText}
         </button>
